@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agora</title>
+    <link rel="icon" href="/static/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/vendor/katex.css" />
+    <link rel="stylesheet" href="/static/vendor/light.css" id="codeTheme" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/vendor/marked.js"></script>
+    <script defer src="/static/vendor/purify.js"></script>
+    <script defer src="/static/vendor/katex.js"></script>
+    <script defer src="/static/vendor/math.js"></script>
+    <script defer src="/static/vendor/highlight.js"></script>
+    <script type="module" src="/static/app.js"></script>
+  </head>
+  <body>
+    <div id="shade" data-action="sidebar"></div>
+    <aside>
+      <div class="brand">
+        <img src="/static/mark.svg" alt="" />Agora<span class="grow"></span><span id="collapse"></span>
+      </div>
+      <div id="primary"></div>
+      <nav id="library"></nav>
+      <div id="sidebarFoot"></div>
+    </aside>
+    <main>
+      <header id="top"></header>
+      <div id="scroll"><div id="results"></div></div>
+      <div id="dock">
+        <div id="welcome">
+          <img src="/static/mark.svg" alt="" />
+          <h1>What shall we explore?</h1>
+        </div>
+        <div id="compose">
+          <div id="attached"></div>
+          <textarea
+            id="prompt"
+            rows="2"
+            placeholder="Ask a question, explore an idea, or attach a paper…"
+            aria-label="Message Agora"
+            autofocus
+          ></textarea>
+          <div id="toolbar"></div>
+        </div>
+        <div id="team"></div>
+      </div>
+    </main>
+    <dialog id="modal"><div id="sheet"></div></dialog>
+    <input type="file" id="upload" multiple hidden accept=".txt,.md,.markdown,.json,.csv,.tex,.pdf" />
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
